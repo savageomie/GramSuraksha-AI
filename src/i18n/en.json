@@ -1,0 +1,338 @@
+{
+    "app_name": "GramSuraksha AI",
+    "tagline": "Rural insurance assistant — voice & text in local languages",
+    "hero_desc": "Explains policies in plain language, recommends the best cover, and helps with claims — even on low or no network.",
+    "features": {
+        "local_lang": "Local Language",
+        "local_lang_desc": "Talk or type in your language",
+        "offline": "Offline Ready",
+        "offline_desc": "Works with low or no network",
+        "voice": "Voice Enabled",
+        "pdf": "PDF Simplifier",
+        "smart_rec": "Smart Recommendations"
+    },
+    "buttons": {
+        "get_started": "Get Started",
+        "continue": "Continue",
+        "voice_chat": "Tap to speak",
+        "text_chat": "Continue with Text Chat"
+    },
+    "welcome_footer": "No account required — explore features instantly",
+    "lang_select": {
+        "title": "Choose Your Language",
+        "subtitle": "Select your preferred language for assistance",
+        "more_soon": "More languages coming soon",
+        "change_anytime": "You can change language anytime from settings",
+        "works_offline": "Works offline too"
+    },
+    "voice": {
+        "title_start": "Talk to Your",
+        "title_end": "Insurance Guide",
+        "subtitle_start": "Use your voice or type to chat with",
+        "subtitle_end": "GramSuraksha AI",
+        "listening": "Listening...",
+        "processing": "Reasoning...",
+        "tap_hint": "Tap to speak in your language",
+        "privacy": "100% Private",
+        "offline": "Works Offline",
+        "multilang": "Multi-language",
+        "footer": "Your voice is converted to text locally\nNo recording stored anywhere"
+    },
+    "nav": {
+        "home": "Home",
+        "survey": "Survey",
+        "plans": "Plans",
+        "assistant": "Assistant"
+    },
+    "topbar": {
+        "language": "Select Language",
+        "recommendations": "Recommendations",
+        "voice": "Voice Assistant",
+        "chat": "GramSuraksha AI",
+        "survey": "Survey"
+    },
+    "chat": {
+        "header": "GramSuraksha Assistant",
+        "status": "Online",
+        "welcome_msg": "Namaste! I am GramSuraksha AI. How can I help you with insurance today?",
+        "placeholder": "Type your message...",
+        "error": "Sorry, I am having trouble connecting to the server. Please try again later."
+    },
+    "survey": {
+        "title": "Household Survey",
+        "subtitle": "Help us understand your needs better to recommend the best insurance plans for you.",
+        "button_analyze": "Analyzing Profile...",
+        "button_continue": "See Recommended Plans",
+        "footer": "Your data is secure and used only for recommendations.",
+        "q1": "1. Family Size",
+        "q2": "2. Monthly Household Income",
+        "q3": "3. Primary Occupation",
+        "q4": "4. Land Size (if applicable)",
+        "q5": "5. Any health issues in family?",
+        "q6": "6. Current Loan Burden",
+        "q7": "7. Number of Dependents (Kids, Elders)",
+        "q8": "8. Do you own livestock?",
+        "q9": "9. Hospital Visit Frequency",
+        "q10": "10. Biggest Financial Risks",
+        "options": {
+            "select_income": "Select income range",
+            "select_frequency": "Select frequency",
+            "farmer": "Farmer",
+            "labor": "Labor",
+            "shopkeeper": "Shopkeeper",
+            "other": "Other",
+            "small": "Small",
+            "medium": "Medium",
+            "large": "Large",
+            "yes": "Yes",
+            "no": "No",
+            "none": "None",
+            "low": "Low",
+            "high": "High",
+            "rarely": "Rarely (once a year or less)",
+            "occasionally": "Occasionally (2-4 times a year)",
+            "frequently": "Frequently (5+ times a year)",
+            "risk_health": "Health Issues",
+            "risk_crop": "Crop Failure",
+            "risk_weather": "Weather Disasters",
+            "risk_livestock": "Livestock Loss",
+            "below_10k": "Below ₹10,000",
+            "10k_20k": "₹10,000 - ₹20,000",
+            "20k_50k": "₹20,000 - ₹50,000",
+            "above_50k": "Above ₹50,000"
+        }
+    },
+    "simplifier": {
+        "title": "Policy Simplifier",
+        "subtitle": "Upload your insurance PDF and get a simple, easy-to-understand explanation",
+        "step1": "Step 1: Upload Your Policy Document",
+        "upload_text": "Upload Policy PDF",
+        "drag_drop": "Drag & drop or click to browse",
+        "pdf_hint": "PDF",
+        "size_hint": "Max 10MB",
+        "processing_complete": "AI Processing Complete!",
+        "processing_desc": "Your policy has been analyzed and simplified.",
+        "summary_title": "Summary & Benefits",
+        "exclusions_title": "Exclusions & Flags",
+        "explain_like_5": "Explain Like I'm 5",
+        "play_audio": "Play Explanation Audio",
+        "listen_hint": "Listen to the simplified explanation in your language",
+        "download": "Download Summary",
+        "save": "Save to Locker"
+    },
+    "dashboard": {
+        "voice_desc": "Speak locally to get help",
+        "chat_desc": "Text-based insurance help",
+        "claims_desc": "Draft claims instantly",
+        "survey_desc": "Profile for better plans",
+        "policy_desc": "Understand documents easily",
+        "plans_desc": "View recommended schemes",
+        "admin_desc": "Manage claims & users",
+        "kyc_title": "My Profile (KYC)",
+        "kyc_desc": "Manage your details",
+        "urgent_title": "Need urgent help?",
+        "urgent_desc": "Talk to our AI Assistant instantly",
+        "urgent_btn": "Start Voice Chat"
+    },
+    "schemes": {
+        "pmjay": {
+            "name": "Ayushman Bharat (PM-JAY)",
+            "subtitle": "Pradhan Mantri Jan Arogya Yojana",
+            "tagline": "World's Largest Health Assurance Scheme",
+            "overview": "Ayushman Bharat PM-JAY is the world's largest health assurance scheme fully financed by the government. It provides a cover of ₹5 Lakhs per family per year for secondary and tertiary care hospitalization.",
+            "benefits": [
+                "Health cover of ₹5 Lakhs per family per year.",
+                "Cashless access to health care services.",
+                "Covers 3 days of pre-hospitalization and 15 days post-hospitalization."
+            ],
+            "eligibility": [
+                "Families identified in SECC 2011 database.",
+                "Households without shelter, destitute, living on alms.",
+                "Manual scavenger families."
+            ],
+            "documents": [
+                "Aadhaar Card",
+                "Ration Card",
+                "Mobile Number linked to Aadhaar"
+            ],
+            "process": [
+                "Check eligibility at mera.pmjay.gov.in.",
+                "Visit an empanelled hospital.",
+                "Get treatment cashless up to ₹5 Lakhs."
+            ]
+        },
+        "pmfby": {
+            "name": "Pradhan Mantri Fasal Bima Yojana",
+            "subtitle": "PMFBY - Crop Insurance",
+            "tagline": "Comprehensive Crop Insurance from Sowing to Harvesting",
+            "overview": "PMFBY aims to support sustainable production in agriculture by providing financial support to farmers suffering crop loss/damage arising from unforeseen events.",
+            "benefits": [
+                "Extremely low premium rates.",
+                "Covers prevented sowing and standing crop loss.",
+                "Covers losses due to non-preventable risks."
+            ],
+            "eligibility": [
+                "All farmers growing notified crops.",
+                "Compulsory for loanee farmers.",
+                "Voluntary for non-loanee farmers."
+            ],
+            "documents": [
+                "Land Possession Certificate (LPC) / 7/12.",
+                "Aadhaar Card.",
+                "Bank Passbook."
+            ],
+            "process": [
+                "Enroll at Bank or CSC.",
+                "Premium deducted automatically for loanee farmers.",
+                "Report loss within 72 hours."
+            ]
+        },
+        "pmjjby": {
+            "name": "PM Jeevan Jyoti Bima Yojana",
+            "subtitle": "PMJJBY - Life Insurance",
+            "tagline": "Life Insurance for just ₹436 per year",
+            "overview": "Pradhan Mantri Jeevan Jyoti Bima Yojana is a one-year life insurance scheme renewable from year to year, offering coverage for death due to any reason.",
+            "benefits": [
+                "Life cover of ₹2 Lakhs.",
+                "Premium of just ₹436 per annum.",
+                "Amount paid to nominee on death."
+            ],
+            "eligibility": [
+                "All bank account holders aged 18-50.",
+                "One person one policy."
+            ],
+            "documents": [
+                "Aadhaar Card",
+                "Bank Account"
+            ],
+            "process": [
+                "Visit your bank branch.",
+                "Fill consent form.",
+                "Auto-debit setup."
+            ]
+        },
+        "labels": {
+            "govt_verified": "Government Verified",
+            "overview": "Overview",
+            "benefits": "Key Benefits",
+            "eligibility": "Who Can Apply?",
+            "documents": "Required Documents",
+            "process": "How to Apply",
+            "visit_site": "Visit Official Website",
+            "help_apply": "Help Me Apply"
+        }
+    },
+    "recommendations": {
+        "title_generic": "Popular Insurance Schemes",
+        "title_custom": "Recommended for You",
+        "smart_match": "Smart Match Technology",
+        "smart_match_desc": "Our AI analyzed your profile and matched you with these plans based on risks, affordability, and needs.",
+        "key_benefits": "Key Benefits",
+        "view_details": "View Details",
+        "need_help": "Need help choosing the right plan?",
+        "talk_expert": "Talk to an Expert",
+        "features": {
+            "health": {
+                "reason": "Free health coverage up to ₹5 Lakhs for eligible families.",
+                "f1": "Cashless treatment at 10,000+ hospitals",
+                "f2": "Annual health checkup included"
+            },
+            "crop": {
+                "reason": "Comprehensive crop protection at very low premiums.",
+                "f1": "Protects against natural calamities",
+                "f2": "Quick claim settlement in 15 days"
+            },
+            "life": {
+                "reason": "Life cover of ₹2 Lakhs for just ₹436/year.",
+                "f1": "Tax benefits under 80C",
+                "f2": "Easy claim process for family"
+            }
+        }
+    },
+    "admin": {
+        "title": "Admin Panel",
+        "subtitle": "Overview of GramSuraksha",
+        "total_farmers": "Total Farmers",
+        "claims_pending": "Claims Pending",
+        "claims_approved": "Claims Approved",
+        "disbursed": "Disbursed Amount",
+        "verify_claims": "Verify New Claims",
+        "attention_msg": "claims require attention",
+        "review": "Review Now",
+        "recent_claims": "Recent Claims",
+        "view_all": "View All",
+        "status": {
+            "approved": "Approved",
+            "pending": "Pending",
+            "rejected": "Rejected",
+            "review": "Review"
+        }
+    },
+    "kyc": {
+        "title": "Insurance Profile",
+        "subtitle": "One-time setup for all insurance schemes",
+        "status_label": "PROFILE STATUS",
+        "status": {
+            "basic": "BASIC",
+            "strong": "STRONG"
+        },
+        "personal_details": "Personal Details",
+        "full_name": "Full Name (as per Aadhaar)",
+        "full_name_placeholder": "Enter full name",
+        "age": "Age",
+        "gender": "Gender",
+        "gender_options": {
+            "male": "Male",
+            "female": "Female",
+            "other": "Other"
+        },
+        "phone": "Phone Number",
+        "occupation": "Occupation",
+        "occupation_placeholder": "e.g. Farmer, Shopkeeper",
+        "identity_address": "Identity & Address",
+        "aadhaar": "Aadhaar (Last 4 Digits)",
+        "pincode": "Pincode",
+        "state": "State",
+        "village": "Village / City",
+        "district": "District",
+        "bank_details": "Bank Details",
+        "bank_hint": "Used for receiving claim benefits directly.",
+        "account_number": "Account Number (Last 4 Digits)",
+        "ifsc": "IFSC Code",
+        "consent": "I confirm this information is accurate and give consent to use it for Insurance Scheme eligibility and application purposes.",
+        "save_btn": "Save Profile"
+    },
+    "claims": {
+        "title": "Claim Assistance",
+        "assistant_title": "Claim Assistant",
+        "select_scheme_placeholder": "Select Scheme",
+        "guide_mode": "Guide",
+        "change_scheme": "Change",
+        "selection_title": "Which insurance do you need help with?",
+        "selection_desc": "Choose a scheme to start the guidance session.",
+        "chat_placeholder": "Type your reply...",
+        "listen": "Listen",
+        "stop": "Stop",
+        "thinking": "Thinking...",
+        "server_error": "Sorry, I am unable to connect to the claim server right now.",
+        "general_error": "Something went wrong. Please try again.",
+        "subtitle": "Get help with your insurance claim",
+        "form": {
+            "crop": "Crop Name (e.g., Wheat)",
+            "area": "Affected Area (Acres)",
+            "reason": "Reason for Loss",
+            "date": "Date of Loss",
+            "village": "Village Name",
+            "district": "District",
+            "submit": "Generate Claim Packet"
+        },
+        "result": {
+            "title": "Claim Packet Ready",
+            "summary": "Summary",
+            "app_text": "Application Text",
+            "docs": "Documents Required",
+            "steps": "Next Steps",
+            "copy": "Copy Text"
+        }
+    }
+}

@@ -1,0 +1,105 @@
+# Node / JavaScript
+node_modules/
+dist/
+/build/
+.vite/
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.eslintcache
+
+# Vite/React production build output
+/dist/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.pytest_cache/
+pip-wheel-metadata/
+*.egg-info/
+.coverage
+coverage.xml
+htmlcov/
+*.sqlite3
+
+# Environment files (do NOT commit secrets)
+.env
+.env.*
+
+# Backend / model artifacts (optional — remove if you want to commit these files)
+backend/data.json
+model_error.txt
+*.ckpt
+*.pt
+*.pth
+*.model
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Build / cache
+.cache/
+coverage/
+.parcel-cache/
+
+# Secrets / keys
+*.pem
+*.key
+*.crt
+
+# ffmpeg / local binaries (if your tools drop binaries locally)
+ffmpeg/
+ffmpeg.exe
+
+# Misc
+*.tmp
+*.bak
+
+# Optional: ignore local Python virtual environment folders often used on Windows
+# venv/
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

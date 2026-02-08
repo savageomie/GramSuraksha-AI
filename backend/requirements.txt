@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+pymupdf
+openai
+python-dotenv
+pdfplumber
+pydantic
+openai-whisper
+numpy
+imageio-ffmpeg
